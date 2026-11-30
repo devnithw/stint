@@ -13,6 +13,7 @@ A tiny floating Pomodoro focus timer. Stint pairs a customizable Pomodoro countd
 - Movable, always-on-top floating timer with a compact pill view.
 - Customizable focus periods, breaks, rounds, and periodic long breaks.
 - Overtime stopwatch after the countdown reaches zero.
+- No pop-up notifications when focus block finishes, this can be distracting. Instead the app flashes and plays a soft tone.  
 - Total focused time and extra time counters.
 - Menu bar icon and a right-click menu. No Dock icon.
 - Stays visible on every Space and over full-screen apps.
